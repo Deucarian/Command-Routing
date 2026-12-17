@@ -1,4 +1,4 @@
-# Deucarian Command Routing
+# KernKit Command Routing
 
 ## Asset selection and project defaults
 
@@ -17,12 +17,12 @@ components for scene callers.
 For simple calls and setup, see [Simple usage](Documentation~/SimpleUsage.md).
 
 Transport-independent command dispatch for Unity applications, with JSON
-protocol support, mandatory Deucarian logging and diagnostics, and a branded
+protocol support, mandatory KernKit Logging and diagnostics, and a branded
 editor management surface.
 
 ## Install
 
-Use the Deucarian Package Installer, or add the Git URL directly:
+Use KernKit Package Installer, or add the Git URL directly:
 
 ```json
 {
@@ -87,7 +87,7 @@ services; the owning composition root must initialize it explicitly.
 
 Open:
 
-**Deucarian Control Center > Communication > Command Routing**
+**KernKits Control Center > Communication > Command Routing**
 
 The single management window owns settings creation, live command testing,
 runtime diagnostics, and validation. Its **Live Tester** tab can validate or
@@ -129,5 +129,5 @@ outbound result envelopes use sanitized values.
 ## Architecture
 
 This package follows the canonical
-[Deucarian Architecture Rules](https://github.com/Deucarian/Package-Registry/blob/main/ARCHITECTURE.md).
+[KernKits Architecture Rules](https://github.com/Deucarian/Package-Registry/blob/main/ARCHITECTURE.md).
 Transport-independent command routing, JSON protocol, diagnostics, logging, and editor tooling for Unity.
