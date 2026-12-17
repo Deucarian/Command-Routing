@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.command-routing",
   "version": "0.3.0",
-  "displayName": "Deucarian Command Routing",
+  "displayName": "KernKit Command Routing",
   "description": "Transport-independent command routing, JSON protocol, diagnostics, logging, and editor tooling for Unity.",
   "unity": "2021.3",
   "license": "MIT",
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/Command-Routing.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "commands",
     "routing",
     "json",
